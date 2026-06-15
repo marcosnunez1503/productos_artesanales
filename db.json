@@ -1,0 +1,32 @@
+{
+  "productos": [
+    {
+      "id": "1",
+      "nombre": "Vela aromática de lavanda",
+      "descripcion": "Hecha a mano con cera de soja",
+      "precio": 1500,
+      "stock": 20,
+      "categoria": "Velas"
+    }
+  ],
+  "clientes": [
+    {
+      "id": "1",
+      "nombre": "Sofía Herrera",
+      "correo": "sofia@email.com",
+      "telefono": "381-555-0284"
+    }
+    
+  ],
+  "ordenes": [
+    {
+      "id": "1",
+      "clienteId": 1,
+      "productoId": 1,
+      "cantidad": 2,
+      "fecha": "2025-06-15",
+      "estado": "Pendiente"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
